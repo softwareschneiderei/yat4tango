@@ -60,7 +60,6 @@ public:
   {}
   //----------------------------------------------------
   void handle_message (yat::Message& msg)
-    throw (yat::Exception)
   {
     try
     {
